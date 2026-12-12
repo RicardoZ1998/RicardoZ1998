@@ -1,99 +1,62 @@
 # 👋 ¡Hola! Soy Ricardo Zuluaga Pulgarín
 
-## 🚀 Sobre mí
-Soy Desarrollador de Software Full Stack y estudiante de la Universidad del Valle, actualmente cursando la carrera de Ingeniería en Sistemas, siempre busco la manera de aprender cosas nuevas, con el objetivo de seguir fortaleciendo mis habilidades y conocimientos en el área.
+### **Backend Developer | Java & Spring Boot | Cloud & Microservices**
 
-Me apasiona crear soluciones tecnológicas robustas, escalables y bien estructuradas.
+Soy **Desarrollador Backend Java** con más de **4 años de experiencia** diseñando, desarrollando y manteniendo aplicaciones distribuidas en entornos de producción, además de estudiante de **8.° semestre de Ingeniería de Sistemas** en la **Universidad del Valle**. 
+
+Me especializo en arquitecturas de microservicios multi-tenant, diseño de APIs REST, integraciones de seguridad SSO (SAML/OIDC) y despliegue de infraestructura escalable en la nube.
 
 ---
 
 ## 🛠️ Stack Tecnológico
 
-### **💻 Lenguajes y Frameworks**
+### **⚙️ Backend & Frameworks**
 ![Java](https://img.shields.io/badge/-Java-007396?logo=java&logoColor=white&style=flat)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black&style=flat)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white&style=flat)
-![React](https://img.shields.io/badge/-React-61DAFB?logo=react&logoColor=black&style=flat)
+![Spring Boot](https://img.shields.io/badge/-Spring%20Boot-6DB33F?logo=spring-boot&logoColor=white&style=flat)
 ![Node.js](https://img.shields.io/badge/-Node.js-339933?logo=node.js&logoColor=white&style=flat)
 ![Express](https://img.shields.io/badge/-Express-000000?logo=express&logoColor=white&style=flat)
-![Tailwind CSS](https://img.shields.io/badge/-Tailwind-06B6D4?logo=tailwind-css&logoColor=white&style=flat)
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-7952B3?logo=bootstrap&logoColor=white&style=flat)
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white&style=flat)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black&style=flat)
+![JUnit](https://img.shields.io/badge/-JUnit-25A162?logo=junit5&logoColor=white&style=flat)
 
-### **🗄️ Bases de Datos y Herramientas**
+### **☁️ Cloud, DevOps & Mensajería**
+![AWS](https://img.shields.io/badge/-Amazon%20Web%20Services-232F3E?logo=amazon-aws&logoColor=white&style=flat)
+![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white&style=flat)
+![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?logo=kubernetes&logoColor=white&style=flat)
+![Jenkins](https://img.shields.io/badge/-Jenkins-D24939?logo=jenkins&logoColor=white&style=flat)
+![GitHub Actions](https://img.shields.io/badge/-GitHub%20Actions-2088FF?logo=github-actions&logoColor=white&style=flat)
+![RabbitMQ](https://img.shields.io/badge/-RabbitMQ-FF6600?logo=rabbitmq&logoColor=white&style=flat)
+![Linux](https://img.shields.io/badge/-Linux%20(Red%20Hat)-EE0000?logo=redhat&logoColor=white&style=flat)
+![Datadog](https://img.shields.io/badge/-Datadog-632CA6?logo=datadog&logoColor=white&style=flat)
+
+### **🗄️ Bases de Datos**
+![MySQL](https://img.shields.io/badge/-MySQL-4479A1?logo=mysql&logoColor=white&style=flat)
+![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?logo=mongodb&logoColor=white&style=flat)
 ![SQL Server](https://img.shields.io/badge/-SQL%20Server-CC2927?logo=microsoft-sql-server&logoColor=white&style=flat)
 ![Oracle](https://img.shields.io/badge/-Oracle-F80000?logo=oracle&logoColor=white&style=flat)
+
+### **🎨 Frontend & Herramientas**
+![React](https://img.shields.io/badge/-React-61DAFB?logo=react&logoColor=black&style=flat)
+![Tailwind CSS](https://img.shields.io/badge/-Tailwind%20CSS-06B6D4?logo=tailwind-css&logoColor=white&style=flat)
+![Auth0](https://img.shields.io/badge/-Auth0%20(SSO)-EB5424?logo=auth0&logoColor=white&style=flat)
+![Postman](https://img.shields.io/badge/-Postman-FF6C37?logo=postman&logoColor=white&style=flat)
 ![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white&style=flat)
 ![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white&style=flat)
 ![GitLab](https://img.shields.io/badge/-GitLab-FC6D26?logo=gitlab&logoColor=white&style=flat)
-![Postman](https://img.shields.io/badge/-Postman-FF6C37?logo=postman&logoColor=white&style=flat)
-![Jenkins](https://img.shields.io/badge/-Jenkins-D24939?logo=jenkins&logoColor=white&style=flat)
-![Datadog](https://img.shields.io/badge/-Datadog-632CA6?logo=datadog&logoColor=white&style=flat)
-![Linux](https://img.shields.io/badge/-Linux-FCC624?logo=linux&logoColor=black&style=flat)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white&style=flat)
-
-### **☁️ Cloud**
-![AWS](https://img.shields.io/badge/-Amazon%20Web%20Services-232F3E?logo=amazon-aws&logoColor=white&style=flat)
-- **Servicios:** EC2, S3, RDS
 
 ---
 
-## 🎓 Formación Académica
-- **Técnico en Sistemas** - SENA *(Terminado)*
-- **Ingeniería en Sistemas** - Universidad del Valle *(En proceso)*
-
-
----
-
-## 🌱 Aprendizaje Continuo
-Actualmente profundizando en:
-- **TypeScript** avanzado y patrones de diseño
-- **Express.js** y arquitecturas RESTful
-- **AWS** - Servicios en la nube y despliegue
-- **Microservicios** y arquitecturas distribuidas
-- **Kotlin** desarrollo de apps mobiles.
+## 🎓 Formación Académica y Certificaciones
+- **Ingeniería de Sistemas** — *Universidad del Valle* *(8.° semestre - En curso)*
+- **Técnico en Sistemas** — *Servicio Nacional de Aprendizaje (SENA)* *(Graduado)*
+- **AWS Academy Graduate - Cloud Foundations** — *Amazon Web Services (AWS)*[cite: 1]
 
 ---
 
-## 💼 Experiencia Profesional
-**Desarrollador Freelance** | 1 año  
-- Desarrollo de aplicaciones full-stack con React y Node.js
-- Implementación de APIs RESTful
-- Integración con bases de datos SQL Server y Oracle
-- Despliegue en AWS con Docker
-
----
-
-## 🚀 Proyecto Destacado
-
-### 🔧 **AuroraFit - Sistema de Gestión para Gimnasios**
-Un sistema completo de gestión para gimnasios con arquitectura multi-tenant y soporte para múltiples sedes.
-
-**🛠️ Stack Tecnológico:**
-- **Frontend:** React, TypeScript, Tailwind CSS
-- **Backend:** Express.js, Node.js
-- **Base de Datos:** SQL Server
-- **DevOps:** Docker
-
-**📋 Características:**
-- Sistema de roles y permisos granular
-- Gestión multi-sede
-- API RESTful documentada
-- Interfaz responsive y moderna
-- Arquitectura escalable y mantenible
-
-**📊 Estado:** 🛠️ En desarrollo activo
-
----
-
-## 🌟 Metodologías y Mejores Prácticas
-- **Metodologías Ágiles:** Scrum, Kanban
-- **Arquitectura:** Clean Code, SOLID Principles
-- **Versionado:** Git Flow, Conventional Commits
-- **Documentación:** API Documentation(Swagger, Postman), Confluence.
-
----
-
-**Idiomas:** Español (nativo), Inglés (básico)
+## 🌟 Buenas Prácticas y Metodologías
+- **Arquitectura y Calidad:** Microservicios, Clean Code, Principios SOLID, Pruebas Unitarias (JUnit)[cite: 1].
+- **Seguridad:** Estándares de autenticación y autorización SSO (SAML / OIDC)[cite: 1].
+- **Flujo de Trabajo:** Scrum, Kanban, Git Flow, Conventional Commits, Documentación API (Swagger / Postman / Confluence)[cite: 1].
 
 ---
 
@@ -104,23 +67,11 @@ Un sistema completo de gestión para gimnasios con arquitectura multi-tenant y s
 ---
 
 ## 🌐 Conecta Conmigo
-- 💼 **LinkedIn:** [Ricardo Zuluaga Pulgarín](https://www.linkedin.com/in/ricardoz1998)
+- 💼 **LinkedIn:** [Ricardo Zuluaga Pulgarín](https://www.linkedin.com/in/ricardo-zuluaga-pulgar%C3%ADn-1a5309170/)
 - 🌐 **Portafolio:** [ricardozuluaga.dev](https://ricardozuluaga.dev)
-- 📧 **Email:** ricardo.zuluaga@correounivalle.edu.co
+- 📧 **Email:** ricardozulu98@gmail.com[cite: 1]
 
 ---
 
-## 💡 Valores Profesionales
-> *"La tecnología es una herramienta poderosa para resolver problemas reales. Mi enfoque siempre es crear soluciones que no solo funcionen, sino que sean escalables, mantenibles y generen valor tangible."*
-
-### 🎯 Objetivos Profesionales
-- Especialización continua en arquitecturas backend robustas
-- Desarrollo de soluciones que impacten positivamente a las organizaciones
-- Crecimiento profesional en equipos de desarrollo ágiles
-
----
-
-⭐ **¡Gracias por visitar mi perfil!** ⭐
-
-*¿Tienes una idea o proyecto interesante? ¡Hablemos!*
-
+⭐ **¡Gracias por visitar mi perfil!** ⭐  
+*¿Tienes un proyecto o reto técnico en mente? ¡Conectemos!*
