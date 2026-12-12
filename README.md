@@ -54,9 +54,9 @@ Me especializo en arquitecturas de microservicios multi-tenant, diseño de APIs 
 ---
 
 ## 🌟 Buenas Prácticas y Metodologías
-- **Arquitectura y Calidad:** Microservicios, Clean Code, Principios SOLID, Pruebas Unitarias (JUnit)[cite: 1].
-- **Seguridad:** Estándares de autenticación y autorización SSO (SAML / OIDC)[cite: 1].
-- **Flujo de Trabajo:** Scrum, Kanban, Git Flow, Conventional Commits, Documentación API (Swagger / Postman / Confluence)[cite: 1].
+- **Arquitectura y Calidad:** Microservicios, Clean Code, Principios SOLID, Pruebas Unitarias (JUnit).
+- **Seguridad:** Estándares de autenticación y autorización SSO (SAML / OIDC).
+- **Flujo de Trabajo:** Scrum, Kanban, Git Flow, Conventional Commits, Documentación API (Swagger / Postman / Confluence).
 
 ---
 
@@ -69,7 +69,7 @@ Me especializo en arquitecturas de microservicios multi-tenant, diseño de APIs 
 ## 🌐 Conecta Conmigo
 - 💼 **LinkedIn:** [Ricardo Zuluaga Pulgarín](https://www.linkedin.com/in/ricardo-zuluaga-pulgar%C3%ADn-1a5309170/)
 - 🌐 **Portafolio:** [ricardozuluaga.dev](https://ricardozuluaga.dev)
-- 📧 **Email:** ricardozulu98@gmail.com[cite: 1]
+- 📧 **Email:** ricardozulu98@gmail.com
 
 ---
 
