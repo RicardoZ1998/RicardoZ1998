@@ -49,7 +49,7 @@ Me especializo en arquitecturas de microservicios multi-tenant, diseño de APIs 
 ## 🎓 Formación Académica y Certificaciones
 - **Ingeniería de Sistemas** — *Universidad del Valle* *(8.° semestre - En curso)*
 - **Técnico en Sistemas** — *Servicio Nacional de Aprendizaje (SENA)* *(Graduado)*
-- **AWS Academy Graduate - Cloud Foundations** — *Amazon Web Services (AWS)*[cite: 1]
+- **AWS Academy Graduate - Cloud Foundations** — *Amazon Web Services (AWS)*
 
 ---
 
