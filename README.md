@@ -68,7 +68,6 @@ Me especializo en arquitecturas de microservicios multi-tenant, diseño de APIs 
 
 ## 🌐 Conecta Conmigo
 - 💼 **LinkedIn:** [Ricardo Zuluaga Pulgarín](https://www.linkedin.com/in/ricardo-zuluaga-pulgar%C3%ADn-1a5309170/)
-- 🌐 **Portafolio:** [ricardozuluaga.dev](https://ricardozuluaga.dev)
 - 📧 **Email:** ricardozulu98@gmail.com
 
 ---
